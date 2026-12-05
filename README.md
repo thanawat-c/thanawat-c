@@ -10,7 +10,7 @@
 
 | Project | Stack | Highlights & Live Demo |
 | :--- | :--- | :--- |
-| **[OrderPulse](https://github.com/thanawat-c/order-pulse)** | Go 1.24 (Gin), Vue 3, TypeScript, PostgreSQL 16, LINE OA | Enterprise B2B Chat-to-Order & Atomic Inventory Engine (`SELECT ... FOR UPDATE`, 4-tier RBAC, Audit Trail, Race-Condition Tests) |
+| **[OrderPulse](https://github.com/thanawat-c/order-pulse)** | Go 1.24 (Gin), Vue 3, TypeScript, PostgreSQL 16, LINE OA | Enterprise B2B Chat-to-Order & Atomic Inventory Engine (`SELECT ... FOR UPDATE`, 4-tier RBAC, Audit Trail, Race-Condition Tests) · [Live Demo](https://order-pulse-tau.vercel.app) |
 | **[AI Cloud Hosting (PaaS)](https://github.com/thanawat-c/ai-cloud-hosting)** | Go, React 19, Docker, PostgreSQL, Azure, Gemini | Self-hosted PaaS with AI Dockerfile synthesis, Managed PostgreSQL & Web SQL Studio · [Live Demo](https://ai-cloud-hosting.vercel.app/login) |
 | **[ScamSense TH](https://github.com/thanawat-c/scamsense-web)** | Python, FastAPI, WangchanBERTa, Whisper INT8, Docker, Azure | Early Thai Call-Center Scam Detection (5–15s), 99.34% Test Acc / 95% Real-Voice Acc · [Live Demo](https://scamsense-web.nicehill-b4a8b476.japaneast.azurecontainerapps.io) |
 | **[Mock API Generator Server](https://github.com/thanawat-c/mock-api-server)** | Go (Gin), Nuxt 4, Vue 3, PostgreSQL (JSONB) | Dynamic RESTful Mock API engine with schema builder, fuzzy search & fault injection · [Live Demo](https://mock-api-server-drab.vercel.app) |
